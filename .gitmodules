@@ -1,39 +1,45 @@
 [submodule "deep/jdb"]
 	path = deep/jdb
-	url = ../jdb.git
+	url = ../jdb
 [submodule "wsound/gather"]
 	path = wsound/gather
-	url = ../gather.git
+	url = ../gather
 [submodule "wsound/dzr"]
 	path = wsound/dzr
-	url = ../dzr.git
+	url = ../dzr
 [submodule "predio"]
 	path = predio
-	url = ../predio.git
+	url = ../predio
 [submodule "hmdb"]
 	path = hmdb
-	url = ../hmdb.git
+	url = ../hmdb
 [submodule "deep/bank-info"]
 	path = deep/bank-info
-	url = ../bank-info.git
+	url = ../bank-info
 [submodule "condo40"]
 	path = condo40
-	url = ../condo40.git
+	url = ../condo40
 [submodule "other"]
 	path = other
-	url = ../other.git
+	url = ../other
 [submodule "univ-gather"]
 	path = univ-gather
-	url = ../univ-gather.git
+	url = ../univ-gather
 [submodule "deep/pyxlconta"]
 	path = deep/pyxlconta
-	url = ../pyxlconta.git
+	url = ../pyxlconta
 [submodule "wsound/sound-creative"]
 	path = wsound/sound-creative
-	url = ../sound-creative.git
+	url = ../sound-creative
 [submodule "bank-ai"]
 	path = bank-ai
-	url = ../bank-ai.git
+	url = ../bank-ai
 [submodule "deep/fastexcel"]
 	path = deep/fastexcel
-	url = ../fastexcel.git
+	url = ../fastexcel
+[submodule "deep/cardworld"]
+	path = deep/cardworld
+	url = ../cardworld
+[submodule "deep/strict-markdown"]
+	path = deep/strict-markdown
+	url = ../strict-markdown
